@@ -1,6 +1,6 @@
 # Zeeshan Tariq
 
-**Python backend developer · Django · FastAPI · AI integrations · Data dashboards**
+**Python backend developer · Django · FastAPI · Agentic AI workflows · Data dashboards**
 
 I build backend systems, internal tools and AI-assisted workflows for small and mid-sized businesses. I've been freelancing since 2017 (Upwork, Fiverr and direct clients in the US), and in 2025 I founded [DataPoch](https://datapoch.com), where I build CRM, automation and analytics tools for clients.
 
@@ -10,13 +10,19 @@ I care about the unglamorous parts that make software trustworthy: idempotent AP
 
 ---
 
+## Currently working on
+
+- Agentic workflows with LangChain and LangGraph
+- ML / AI applications built on Supabase
+- BoxLite, for running agent code in isolated sandboxes
+
 ## What I work with
 
 | Area | Tools |
 |---|---|
 | Backend | Python, Django, FastAPI, REST APIs, Django allauth |
-| Data | PostgreSQL, MySQL, SQLite, Pandas, NumPy, Plotly |
-| AI integration | OpenAI-compatible APIs (Groq, Fireworks), embeddings and retrieval, multi-step LLM agents |
+| Data | PostgreSQL, MySQL, SQLite, Pandas, NumPy, Plotly, Supabase |
+| AI integration | OpenAI-compatible APIs (Groq, Fireworks), embeddings and retrieval, multi-step LLM agents, agentic workflows, LangChain, LangGraph, BoxLite |
 | Frontend | HTML, CSS, Bootstrap, JavaScript, React (integration level), Streamlit |
 | Delivery | Docker, GitHub Actions, Streamlit Cloud, cPanel/Linux hosting |
 
